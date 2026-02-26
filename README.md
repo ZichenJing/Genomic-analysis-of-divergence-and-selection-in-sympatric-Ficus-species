@@ -1,0 +1,2 @@
+# Genomic-analysis-of-divergence-and-selection-in-sympatric-Ficus-species
+This project understands speciation processes in two sympatric Ficus species. I optimized DNA extraction protocols for field samples and implemented bioinformatics pipelines for quality control, read alignment, and variant calling. I analyzed genetic diversity, population structure, and selection signals to interpret genome-scale datasets.
